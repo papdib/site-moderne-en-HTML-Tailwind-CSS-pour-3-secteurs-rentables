@@ -1,27 +1,35 @@
-# 🌐 [Nom du Projet ou de l'Entreprise Cliente]
+# Trois sites vitrines HTML / Tailwind
 
-Site vitrine moderne, rapide et entièrement adapté aux mobiles (Responsive Design), conçu pour présenter les services des entreprises et faciliter la prise de contact client.
+Une collection de trois démonstrations responsive pour des secteurs à forte demande locale :
 
-🔗 **Aperçu en ligne :** [Insérer le lien Vercel / Netlify ici]
+| Secteur | Démonstration | Pages principales |
+| --- | --- | --- |
+| Cabinet dentaire | [`dentaire/index.html`](dentaire/index.html) | Soins, équipe, avis, rendez-vous |
+| Agence immobilière | [`immobilier/index.html`](immobilier/index.html) | Biens filtrables, quartiers, méthode, estimation |
+| Restaurant | [`restaurant/index.html`](restaurant/index.html) | Carte par catégories, salle, réservation |
 
-## ✨ Fonctionnalités clés
-- **Design Moderne & Responsive :** Affichage optimisé sur ordinateurs, tablettes et smartphones.
-- **Navigation fluide :** Accès rapide aux sections clés (Accueil, Services, À propos, Contact).
-- **Contact Direct :** Intégration de boutons d'action rapide (Appel direct, WhatsApp, Formulaire de contact).
-- **Performance & SEO :** Code léger optimisé pour un chargement rapide et un bon référencement naturel.
+## Fonctionnalités
 
-## 🛠️ Technologies utilisées
-- HTML5 / CSS3 (ou Tailwind CSS)
-- JavaScript
-- Déployé via [Vercel / Netlify / GitHub Pages]
+- Mise en page responsive sur mobile, tablette et desktop.
+- Navigation mobile adaptée à chaque démonstration.
+- Cartes, filtres et formulaires interactifs en JavaScript natif.
+- Palette et typographie propres à chaque secteur.
+- Textes, adresses, numéros et informations clairement fictifs.
+- Aucun outil de build requis : les pages utilisent Tailwind via CDN.
 
-## 🚀 Aperçu local
-Pour visualiser le projet sur votre machine :
-1. Téléchargez ou clonez ce dépôt :
+## Aperçu local
+
+1. Clonez le dépôt :
    ```bash
    git clone https://github.com/papdib/site-moderne-en-HTML-Tailwind-CSS-pour-3-secteurs-rentables.git
    ```
-2. Ouvrez simplement le fichier `index.html` dans votre navigateur web.
+2. Lancez un serveur local :
+   ```bash
+   cd site-moderne-en-HTML-Tailwind-CSS-pour-3-secteurs-rentables
+   python3 -m http.server 4173
+   ```
+3. Ouvrez `http://localhost:4173/`.
 
----
-*Conçu et développé par Papdib — Contact : dibdaou@gmail.com
+Les formulaires sont des simulations front-end : ils affichent une confirmation locale mais n'envoient aucune donnée à un serveur.
+
+Conçu par Papdib — Contact : dibdaou@gmail.com
