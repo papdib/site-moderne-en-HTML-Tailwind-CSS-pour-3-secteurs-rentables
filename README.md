@@ -19,9 +19,9 @@ Site vitrine moderne, rapide et entièrement adapté aux mobiles (Responsive Des
 Pour visualiser le projet sur votre machine :
 1. Téléchargez ou clonez ce dépôt :
    ```bash
-   git clone https://github.com[votre-nom-utilisateur]/[nom-du-repo].git
+   git clone https://github.com/papdib/site-moderne-en-HTML-Tailwind-CSS-pour-3-secteurs-rentables.git
    ```
 2. Ouvrez simplement le fichier `index.html` dans votre navigateur web.
 
 ---
-*Conçu et développé par **[Votre Nom / Votre Agence]** — Contact : [Votre Email ou Numéro WhatsApp]*
+*Conçu et développé par Papdib — Contact : dibdaou@gmail.com
