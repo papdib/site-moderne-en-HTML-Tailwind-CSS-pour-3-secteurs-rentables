@@ -1,6 +1,6 @@
 # 🌐 [Nom du Projet ou de l'Entreprise Cliente]
 
-Site vitrine moderne, rapide et entièrement adapté aux mobiles (Responsive Design), conçu pour présenter les services de **[Nom de l'Entreprise]** et faciliter la prise de contact client.
+Site vitrine moderne, rapide et entièrement adapté aux mobiles (Responsive Design), conçu pour présenter les services des entreprises et faciliter la prise de contact client.
 
 🔗 **Aperçu en ligne :** [Insérer le lien Vercel / Netlify ici]
 
