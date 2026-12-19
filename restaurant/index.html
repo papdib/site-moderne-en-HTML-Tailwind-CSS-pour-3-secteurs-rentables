@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Terrasse de Ngor — Restaurant à Dakar</title>
+  <meta name="description" content="La Terrasse de Ngor, cuisine sénégalaise et grillades face à la mer. Réservez une table pour le déjeuner ou le dîner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,460;6..72,560&family=Outfit:wght@340;480;580&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wine: "#3c1c22",
+            wineDeep: "#2a1217",
+            cream: "#f6f0e6",
+            sand: "#e7dccb",
+            leaf: "#6d7a45",
+            ember: "#c4622d"
+          },
+          fontFamily: {
+            serif: ["Newsreader", "Georgia", "serif"],
+            sans: ["Outfit", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-cream text-wineDeep font-sans antialiased">
+  <header class="absolute inset-x-0 top-0 z-30">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 text-cream">
+      <a href="#haut" class="font-serif text-2xl">La Terrasse <span class="italic">de Ngor</span></a>
+      <nav class="hidden items-center gap-7 text-sm md:flex">
+        <a href="#carte" class="hover:text-sand">La carte</a>
+        <a href="#salle" class="hover:text-sand">La salle</a>
+        <a href="#infos" class="hover:text-sand">Horaires</a>
+        <a href="#reserver" class="border border-cream/40 px-4 py-2 hover:bg-cream hover:text-wine">Réserver</a>
+      </nav>
+      <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-cream/40 md:hidden" aria-label="Ouvrir le menu">
+        <span class="block h-px w-4 bg-cream"></span>
+      </button>
+    </div>
+    <div id="mobileNav" class="mx-5 hidden border border-cream/20 bg-wine/95 p-5 text-cream md:hidden">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="#carte">La carte</a>
+        <a href="#salle">La salle</a>
+        <a href="#infos">Horaires</a>
+        <a href="#reserver">Réserver</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="haut">
+    <section class="relative min-h-[100svh]">
+      <img
+        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80"
+        alt="Table dressée en terrasse au coucher du soleil"
+        class="absolute inset-0 h-full w-full object-cover"
+      />
+      <div class="absolute inset-0 bg-gradient-to-t from-wineDeep via-wineDeep/55 to-wineDeep/25"></div>
+      <div class="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-end px-5 pb-16 pt-32 text-cream">
+        <p class="text-xs uppercase tracking-[0.24em] text-sand">Ngor · face à l’île</p>
+        <h1 class="mt-4 max-w-3xl font-serif text-5xl leading-[1.02] sm:text-7xl">
+          Le poisson du matin, la terrasse du soir.
+        </h1>
+        <p class="mt-5 max-w-md text-lg text-cream/80">
+          Cuisine sénégalaise et grillades. Service continu le week-end, deux services en semaine.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#reserver" class="bg-ember px-5 py-3 text-sm text-cream">Réserver une table</a>
+          <a href="#carte" class="border border-cream/40 px-5 py-3 text-sm">Voir la carte</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 lg:grid-cols-2">
+      <div>
+        <p class="text-xs uppercase tracking-[0.22em] text-leaf">La maison</p>
+        <h2 class="mt-3 font-serif text-4xl leading-tight sm:text-5xl">Une cuisine de marché, pas une carte figée.</h2>
+        <p class="mt-5 leading-relaxed text-wineDeep/75">
+          Le thiéboudienne change avec le poisson du jour. Les grillades partent du feu de bois après 19 h. Les pastels sont faits le matin, ils s’arrêtent quand le plateau est vide.
+        </p>
+        <p class="mt-4 leading-relaxed text-wineDeep/75">
+          Quarante couverts en salle, vingt-quatre en terrasse. Au-delà, nous refusons plutôt que de serrer les tables.
+        </p>
+      </div>
+      <img
+        src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80"
+        alt="Plat dressé, herbes et sauce claire"
+        class="aspect-[5/4] w-full object-cover"
+      />
+    </section>
+
+    <section id="carte" class="bg-wine text-cream">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p class="text-xs uppercase tracking-[0.22em] text-sand">Carte</p>
+            <h2 class="mt-2 font-serif text-4xl">Ce soir à Ngor</h2>
+          </div>
+          <div class="flex flex-wrap gap-2" role="tablist">
+            <button data-menu="entrees" class="menu-btn bg-cream px-3 py-1.5 text-sm text-wine">Entrées</button>
+            <button data-menu="plats" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Plats</button>
+            <button data-menu="grillades" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Grillades</button>
+            <button data-menu="desserts" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Desserts</button>
+          </div>
+        </div>
+
+        <div class="mt-10">
+          <div data-panel="entrees" class="menu-panel grid gap-6 sm:grid-cols-2">
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Pastels</h3><span>2 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Beignets de poisson, sauce pimentée à part.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Salade de mangue</h3><span>3 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Mangue verte, oignon, bissap, arachide grillée.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Accras de niébé</h3><span>2 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Quatre pièces, citron et piment.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Soupe de poisson</h3><span>4 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Bouillon clair, légumes du matin, pain grillé.</p>
+            </article>
+          </div>
+
+          <div data-panel="plats" class="menu-panel hidden grid gap-6 sm:grid-cols-2">
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Thiéboudienne</h3><span>7 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Riz, poisson du jour, légumes. Sauce à demander douce ou relevée.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Yassa poulet</h3><span>7 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Oignons confits, citron, olives, riz blanc.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Mafé légumes</h3><span>6 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Sauce arachide, sans viande. Servi avec du fonio sur demande.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Capitaine braisé</h3><span>9 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Entier, selon arrivage. Accompagnement au choix.</p>
+            </article>
+          </div>
+
+          <div data-panel="grillades" class="menu-panel hidden grid gap-6 sm:grid-cols-2">
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Brochettes de lotte</h3><span>8 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Feu de bois, citron vert, attiéké.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Côtes d’agneau</h3><span>11 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Deux pièces, sauce yassa à côté, frites de patate douce.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Gambas</h3><span>12 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Grillées à l’ail, persil, pain chaud.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Légumes du feu</h3><span>5 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Poivrons, aubergine, oignon, huile d’arachide.</p>
+            </article>
+          </div>
+
+          <div data-panel="desserts" class="menu-panel hidden grid gap-6 sm:grid-cols-2">
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Thiakry</h3><span>3 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Mil, lait caillé, vanille, un peu de muscade.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Mangue rôtie</h3><span>3 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Citron vert, yaourt, miel.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Beignets de banane</h3><span>2 500</span></div>
+              <p class="mt-1 text-sm text-cream/65">Servis chauds, sucre muscovado.</p>
+            </article>
+            <article class="border-t border-cream/20 pt-4">
+              <div class="flex justify-between gap-4"><h3 class="font-serif text-2xl">Café Touba</h3><span>1 000</span></div>
+              <p class="mt-1 text-sm text-cream/65">Ou thé menthe. Digestif maison sur demande.</p>
+            </article>
+          </div>
+        </div>
+        <p class="mt-10 text-sm text-cream/50">Prix en francs CFA. La carte du midi est plus courte : thiéboudienne, yassa et plat du jour.</p>
+      </div>
+    </section>
+
+    <section id="salle" class="mx-auto max-w-6xl px-5 py-16">
+      <p class="text-xs uppercase tracking-[0.22em] text-leaf">La salle</p>
+      <h2 class="mt-2 font-serif text-4xl">Terrasse jusqu’à 23 h, salle climatisée derrière.</h2>
+      <div class="mt-8 grid gap-4 md:grid-cols-3">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Salle du restaurant, tables en bois" class="aspect-[4/5] w-full object-cover md:col-span-1" />
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80" alt="Terrasse en fin de journée" class="aspect-[4/5] w-full object-cover" />
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Grillades au feu" class="aspect-[4/5] w-full object-cover" />
+      </div>
+    </section>
+
+    <section id="infos" class="border-y border-wine/10 bg-sand/50">
+      <div class="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:grid-cols-3">
+        <div>
+          <h3 class="font-serif text-2xl">Horaires</h3>
+          <p class="mt-3 text-sm leading-relaxed">Mar – Ven · 12 h – 15 h et 19 h – 23 h<br />Sam – Dim · 12 h – 23 h, service continu<br />Lundi · fermé</p>
+        </div>
+        <div>
+          <h3 class="font-serif text-2xl">Adresse</h3>
+          <p class="mt-3 text-sm leading-relaxed">Corniche de Ngor, après le phare<br />Dakar<br />+221 33 820 44 18</p>
+        </div>
+        <div>
+          <h3 class="font-serif text-2xl">À savoir</h3>
+          <p class="mt-3 text-sm leading-relaxed">Groupes de 8 et plus : menu unique, réservation 48 h avant. Chiens acceptés en terrasse.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserver" class="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-2">
+      <div>
+        <p class="text-xs uppercase tracking-[0.22em] text-leaf">Réservation</p>
+        <h2 class="mt-2 font-serif text-4xl sm:text-5xl">Gardez la table, pas la file.</h2>
+        <p class="mt-4 max-w-md text-sm leading-relaxed text-wineDeep/75">
+          Le vendredi et le samedi soir partent vite. Une demande ici est confirmée par téléphone dans l’heure, pendant le service.
+        </p>
+      </div>
+      <form id="resaForm" class="bg-white/60 p-6 sm:p-8" novalidate>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <label class="text-sm">Nom
+            <input name="nom" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+          </label>
+          <label class="text-sm">Téléphone
+            <input name="tel" type="tel" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+          </label>
+          <label class="text-sm">Date
+            <input name="date" type="date" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+          </label>
+          <label class="text-sm">Heure
+            <select name="heure" class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember">
+              <option>12 h 30</option>
+              <option>13 h 30</option>
+              <option>19 h 30</option>
+              <option>21 h 00</option>
+            </select>
+          </label>
+          <label class="text-sm">Couverts
+            <input name="couverts" type="number" min="1" max="12" value="2" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+          </label>
+          <label class="text-sm">Placement
+            <select name="place" class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember">
+              <option>Terrasse</option>
+              <option>Salle</option>
+              <option>Indifférent</option>
+            </select>
+          </label>
+          <label class="text-sm sm:col-span-2">Note
+            <textarea name="note" rows="3" class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" placeholder="Anniversaire, allergie, chaise haute…"></textarea>
+          </label>
+        </div>
+        <button type="submit" class="mt-5 bg-wine px-5 py-3 text-sm text-cream transition hover:bg-ember">Demander la table</button>
+        <p id="resaOk" class="mt-4 hidden text-sm text-leaf">Demande envoyée. Nous appelons pour confirmer la table.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-wineDeep text-cream/70">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm">
+      <p>© 2026 La Terrasse de Ngor · Restaurant fictif de démonstration</p>
+      <a href="../index.html" class="underline underline-offset-4">Les trois sites</a>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileNav = document.getElementById("mobileNav");
+    menuBtn.addEventListener("click", () => mobileNav.classList.toggle("hidden"));
+    mobileNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => mobileNav.classList.add("hidden")));
+
+    const menuButtons = document.querySelectorAll(".menu-btn");
+    const panels = document.querySelectorAll(".menu-panel");
+    menuButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        menuButtons.forEach((b) => {
+          const on = b === btn;
+          b.classList.toggle("bg-cream", on);
+          b.classList.toggle("text-wine", on);
+          b.classList.toggle("border", !on);
+          b.classList.toggle("border-cream/30", !on);
+        });
+        panels.forEach((panel) => {
+          panel.classList.toggle("hidden", panel.dataset.panel !== btn.dataset.menu);
+        });
+      });
+    });
+
+    document.getElementById("resaForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!event.currentTarget.reportValidity()) return;
+      document.getElementById("resaOk").classList.remove("hidden");
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>

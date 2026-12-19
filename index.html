@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trois sites — dentaire, immobilier, restaurant</title>
+  <meta name="description" content="Trois sites vitrines en HTML et Tailwind : cabinet dentaire, agence immobilière et restaurant." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520&family=Outfit:wght@380;520&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ["Fraunces", "Georgia", "serif"],
+            sans: ["Outfit", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#f7f4ee] font-sans text-[#1c1915] antialiased">
+  <main class="mx-auto max-w-5xl px-5 py-16">
+    <p class="text-xs uppercase tracking-[0.22em] text-[#8a6232]">Démonstrations</p>
+    <h1 class="mt-3 max-w-xl font-serif text-5xl leading-[1.05] tracking-tight">Trois secteurs, trois sites prêts à montrer.</h1>
+    <p class="mt-5 max-w-lg text-[#1c1915]/70">Pages autonomes en HTML et Tailwind. Textes, adresses et numéros sont fictifs, à remplacer par ceux du client.</p>
+
+    <div class="mt-12 grid gap-5 md:grid-cols-3">
+      <a href="dentaire/index.html" class="group block border border-[#e4dccf] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#1d6b5c]">
+        <p class="text-xs uppercase tracking-[0.18em] text-[#1d6b5c]">Santé</p>
+        <h2 class="mt-3 font-serif text-3xl">Clinique Alizé</h2>
+        <p class="mt-2 text-sm leading-relaxed text-[#1c1915]/70">Cabinet dentaire. Soins, équipe, avis et prise de rendez-vous.</p>
+        <p class="mt-6 text-sm underline underline-offset-4">Ouvrir le site</p>
+      </a>
+      <a href="immobilier/index.html" class="group block border border-[#e4dccf] bg-[#14120f] p-5 text-[#f3efe6] transition hover:-translate-y-0.5">
+        <p class="text-xs uppercase tracking-[0.18em] text-[#a6844a]">Immobilier</p>
+        <h2 class="mt-3 font-serif text-3xl">Kër Immobilier</h2>
+        <p class="mt-2 text-sm leading-relaxed text-[#f3efe6]/70">Agence. Biens filtrables, quartiers, méthode et estimation.</p>
+        <p class="mt-6 text-sm underline underline-offset-4">Ouvrir le site</p>
+      </a>
+      <a href="restaurant/index.html" class="group block border border-[#e4dccf] bg-[#3c1c22] p-5 text-[#f6f0e6] transition hover:-translate-y-0.5">
+        <p class="text-xs uppercase tracking-[0.18em] text-[#e7dccb]">Restaurant</p>
+        <h2 class="mt-3 font-serif text-3xl">La Terrasse de Ngor</h2>
+        <p class="mt-2 text-sm leading-relaxed text-[#f6f0e6]/75">Table locale. Carte par catégories, salle et réservation.</p>
+        <p class="mt-6 text-sm underline underline-offset-4">Ouvrir le site</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

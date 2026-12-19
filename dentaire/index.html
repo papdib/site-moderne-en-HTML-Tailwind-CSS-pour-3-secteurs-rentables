@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinique Alizé — Cabinet dentaire à Dakar</title>
+  <meta name="description" content="Clinique Alizé, cabinet dentaire aux Almadies. Soins, implants, orthodontie et urgences. Prenez rendez-vous en ligne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,560&family=Outfit:wght@340;460;560&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#172421",
+            mist: "#f4f1ea",
+            paper: "#fbf9f5",
+            pine: "#1d6b5c",
+            pineDeep: "#12493e",
+            clay: "#c45c3e",
+            line: "#e4ddd0"
+          },
+          fontFamily: {
+            serif: ["Fraunces", "Georgia", "serif"],
+            sans: ["Outfit", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-link { position: relative; }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0; bottom: -4px;
+      width: 100%; height: 1px;
+      background: currentColor;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s ease;
+    }
+    .nav-link:hover::after { transform: scaleX(1); }
+  </style>
+</head>
+<body class="bg-paper text-ink font-sans antialiased">
+  <header class="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
+      <a href="#haut" class="flex items-center gap-3">
+        <span class="grid h-9 w-9 place-items-center rounded-full bg-pine text-sm text-paper">A</span>
+        <span class="leading-tight">
+          <span class="block font-serif text-lg tracking-tight">Clinique Alizé</span>
+          <span class="block text-[11px] uppercase tracking-[0.18em] text-ink/55">Cabinet dentaire</span>
+        </span>
+      </a>
+      <nav class="hidden items-center gap-7 text-sm text-ink/80 md:flex">
+        <a class="nav-link" href="#soins">Soins</a>
+        <a class="nav-link" href="#approche">Approche</a>
+        <a class="nav-link" href="#equipe">Équipe</a>
+        <a class="nav-link" href="#avis">Avis</a>
+        <a class="nav-link" href="#rdv">Rendez-vous</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="tel:+221338201140" class="hidden text-sm text-ink/70 lg:block">+221 33 820 11 40</a>
+        <a href="#rdv" class="bg-clay px-4 py-2 text-sm text-paper transition hover:bg-ink">Prendre RDV</a>
+        <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-line md:hidden" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span class="block h-px w-4 bg-ink"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobileNav" class="hidden border-t border-line bg-paper px-5 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm">
+        <a href="#soins">Soins</a>
+        <a href="#approche">Approche</a>
+        <a href="#equipe">Équipe</a>
+        <a href="#avis">Avis</a>
+        <a href="#rdv">Rendez-vous</a>
+        <a href="tel:+221338201140">+221 33 820 11 40</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="haut">
+    <section class="mx-auto grid max-w-6xl items-end gap-10 px-5 pb-16 pt-12 lg:grid-cols-12 lg:pt-20">
+      <div class="lg:col-span-6">
+        <p class="text-xs uppercase tracking-[0.22em] text-pine">Almadies · Dakar</p>
+        <h1 class="mt-4 font-serif text-5xl leading-[1.02] tracking-tight sm:text-6xl">
+          Un sourire soigné, sans rendez-vous interminable.
+        </h1>
+        <p class="mt-6 max-w-md text-lg leading-relaxed text-ink/75">
+          Bilan, soins, implants et orthodontie dans un cabinet clair, au calme. Urgences le jour même quand un créneau se libère.
+        </p>
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#rdv" class="bg-pine px-5 py-3 text-sm text-paper transition hover:bg-pineDeep">Réserver un bilan</a>
+          <a href="#soins" class="text-sm underline decoration-line underline-offset-4">Voir les soins</a>
+        </div>
+        <dl class="mt-12 grid grid-cols-3 gap-4 border-t border-line pt-6 text-sm">
+          <div>
+            <dt class="text-ink/50">Ouvert</dt>
+            <dd class="mt-1 font-medium">Lun – Sam</dd>
+          </div>
+          <div>
+            <dt class="text-ink/50">Première visite</dt>
+            <dd class="mt-1 font-medium">45 min</dd>
+          </div>
+          <div>
+            <dt class="text-ink/50">Urgence</dt>
+            <dd class="mt-1 font-medium">Jour même</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="lg:col-span-6">
+        <figure class="relative">
+          <img
+            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=80"
+            alt="Salle de soins lumineuse de la Clinique Alizé"
+            class="aspect-[5/4] w-full object-cover"
+          />
+          <figcaption class="absolute bottom-4 left-4 bg-paper/95 px-4 py-3 text-sm shadow-sm">
+            Cabinet aux Almadies · Route de Ngor
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="soins" class="border-y border-line bg-mist">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p class="text-xs uppercase tracking-[0.22em] text-pine">Soins</p>
+            <h2 class="mt-3 font-serif text-4xl tracking-tight">Ce que nous prenons en charge</h2>
+          </div>
+          <p class="max-w-sm text-sm leading-relaxed text-ink/70">Chaque plan de traitement est expliqué avant de commencer, avec un devis écrit.</p>
+        </div>
+        <div class="mt-10 grid gap-px bg-line sm:grid-cols-2 lg:grid-cols-3">
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">01</p>
+            <h3 class="mt-4 text-lg">Bilan &amp; détartrage</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Examen complet, radios si besoin, et nettoyage. Le point de départ de tout suivi.</p>
+          </article>
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">02</p>
+            <h3 class="mt-4 text-lg">Soins conservateurs</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Caries, reconstitutions et dévitalisations, avec anesthésie locale adaptée.</p>
+          </article>
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">03</p>
+            <h3 class="mt-4 text-lg">Esthétique du sourire</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Facettes, éclaircissement et harmonisation. Le résultat reste naturel, pas uniforme.</p>
+          </article>
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">04</p>
+            <h3 class="mt-4 text-lg">Implants</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Remplacement d’une ou plusieurs dents. Bilan osseux et calendrier clair dès la première visite.</p>
+          </article>
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">05</p>
+            <h3 class="mt-4 text-lg">Orthodontie</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Gouttières transparentes pour adolescents et adultes. Suivi toutes les 6 à 8 semaines.</p>
+          </article>
+          <article class="bg-paper p-6">
+            <p class="font-serif text-2xl text-pine">06</p>
+            <h3 class="mt-4 text-lg">Urgences</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/70">Douleur, dent cassée, abcès. Appelez avant 11 h : nous gardons des créneaux le matin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approche" class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-20 lg:grid-cols-2">
+      <img
+        src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80"
+        alt="Praticienne en consultation avec une patiente"
+        class="aspect-[4/5] w-full object-cover"
+      />
+      <div>
+        <p class="text-xs uppercase tracking-[0.22em] text-pine">Approche</p>
+        <h2 class="mt-3 font-serif text-4xl tracking-tight">On explique avant d’agir.</h2>
+        <ul class="mt-8 space-y-6">
+          <li class="border-t border-line pt-5">
+            <h3 class="font-medium">Devis avant tout acte non urgent</h3>
+            <p class="mt-1 text-sm leading-relaxed text-ink/70">Vous repartez avec le détail des soins, le nombre de séances et le montant.</p>
+          </li>
+          <li class="border-t border-line pt-5">
+            <h3 class="font-medium">Douleur prise au sérieux</h3>
+            <p class="mt-1 text-sm leading-relaxed text-ink/70">Anesthésie progressive, pauses si besoin. Les enfants sont reçus avec un parent dans la salle.</p>
+          </li>
+          <li class="border-t border-line pt-5">
+            <h3 class="font-medium">Suivi après le soin</h3>
+            <p class="mt-1 text-sm leading-relaxed text-ink/70">Un message le lendemain des actes plus lourds, et un rappel pour le contrôle à six mois.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="equipe" class="bg-ink text-paper">
+      <div class="mx-auto max-w-6xl px-5 py-16">
+        <p class="text-xs uppercase tracking-[0.22em] text-paper/50">Équipe</p>
+        <h2 class="mt-3 font-serif text-4xl tracking-tight">Trois praticiens, un seul secrétariat.</h2>
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <article>
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Awa Ndiaye" class="aspect-[3/4] w-full object-cover object-top" />
+            <h3 class="mt-4 font-serif text-2xl">Dre Awa Ndiaye</h3>
+            <p class="text-sm text-paper/60">Chirurgien-dentiste · implants</p>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80" alt="Portrait du Dr Moussa Diallo" class="aspect-[3/4] w-full object-cover object-top" />
+            <h3 class="mt-4 font-serif text-2xl">Dr Moussa Diallo</h3>
+            <p class="text-sm text-paper/60">Omnipratique · urgences</p>
+          </article>
+          <article>
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Fatou Sarr" class="aspect-[3/4] w-full object-cover object-top" />
+            <h3 class="mt-4 font-serif text-2xl">Dre Fatou Sarr</h3>
+            <p class="text-sm text-paper/60">Orthodontie · esthétique</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="avis" class="mx-auto max-w-6xl px-5 py-20">
+      <p class="text-xs uppercase tracking-[0.22em] text-pine">Patients</p>
+      <h2 class="mt-3 max-w-xl font-serif text-4xl tracking-tight">Ce qu’ils retiennent après la visite.</h2>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        <blockquote class="border border-line p-6">
+          <p class="leading-relaxed">« J’avais peur des implants. On m’a montré le calendrier sur papier, séance par séance. Rien n’a dérapé. »</p>
+          <footer class="mt-6 text-sm text-ink/60">Aminata B. · Mermoz</footer>
+        </blockquote>
+        <blockquote class="border border-line p-6">
+          <p class="leading-relaxed">« Mon fils de 8 ans a fait son premier détartrage sans pleurer. Le secrétariat a appelé le soir pour prendre des nouvelles. »</p>
+          <footer class="mt-6 text-sm text-ink/60">Ibrahima F. · Ouakam</footer>
+        </blockquote>
+        <blockquote class="border border-line p-6">
+          <p class="leading-relaxed">« Urgence un mardi à 9 h, vue à 11 h 30. Devis envoyé par message avant même que je quitte le fauteuil. »</p>
+          <footer class="mt-6 text-sm text-ink/60">Khady M. · Almadies</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section id="rdv" class="border-t border-line bg-mist">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 py-16 lg:grid-cols-2">
+        <div>
+          <p class="text-xs uppercase tracking-[0.22em] text-pine">Rendez-vous</p>
+          <h2 class="mt-3 font-serif text-4xl tracking-tight">Choisissez un motif, on confirme dans la journée.</h2>
+          <p class="mt-4 max-w-md text-sm leading-relaxed text-ink/70">
+            Le secrétariat rappelle entre 9 h et 18 h. Pour une douleur aiguë, appelez directement le
+            <a class="underline" href="tel:+221338201140">+221 33 820 11 40</a>.
+          </p>
+          <address class="mt-8 not-italic text-sm leading-relaxed text-ink/80">
+            Route de Ngor, résidence Les Alizés<br />
+            Almadies, Dakar<br />
+            Lun – Ven · 8 h 30 – 18 h 30<br />
+            Sam · 9 h – 13 h
+          </address>
+        </div>
+        <form id="rdvForm" class="bg-paper p-6 sm:p-8" novalidate>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="block text-sm sm:col-span-1">
+              Nom
+              <input name="nom" required class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
+            </label>
+            <label class="block text-sm">
+              Téléphone
+              <input name="tel" type="tel" required class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
+            </label>
+            <label class="block text-sm sm:col-span-2">
+              Motif
+              <select name="motif" class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine">
+                <option>Bilan &amp; détartrage</option>
+                <option>Douleur / urgence</option>
+                <option>Implant</option>
+                <option>Orthodontie</option>
+                <option>Esthétique</option>
+              </select>
+            </label>
+            <label class="block text-sm">
+              Jour souhaité
+              <input name="jour" type="date" required class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
+            </label>
+            <label class="block text-sm">
+              Moment
+              <select name="moment" class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine">
+                <option>Matin</option>
+                <option>Après-midi</option>
+                <option>Indifférent</option>
+              </select>
+            </label>
+            <label class="block text-sm sm:col-span-2">
+              Précision
+              <textarea name="note" rows="3" class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" placeholder="Douleur, enfant, reprise de traitement…"></textarea>
+            </label>
+          </div>
+          <button type="submit" class="mt-5 bg-pine px-5 py-3 text-sm text-paper transition hover:bg-pineDeep">Envoyer la demande</button>
+          <p id="rdvOk" class="mt-4 hidden text-sm text-pine">Demande enregistrée. Le secrétariat vous rappelle pour confirmer l’heure.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm text-ink/60">
+      <p>© 2026 Clinique Alizé · Cabinet fictif de démonstration</p>
+      <a href="../index.html" class="underline underline-offset-4">Les trois sites</a>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileNav = document.getElementById("mobileNav");
+    menuBtn.addEventListener("click", () => {
+      const open = mobileNav.classList.toggle("hidden") === false;
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    mobileNav.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => mobileNav.classList.add("hidden"));
+    });
+    document.getElementById("rdvForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!event.currentTarget.reportValidity()) return;
+      document.getElementById("rdvOk").classList.remove("hidden");
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
