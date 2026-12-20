@@ -1,35 +1,23 @@
-# Trois sites vitrines HTML / Tailwind
+# Trois sites vitrines — dentaire, immobilier, restaurant
 
-Une collection de trois démonstrations responsive pour des secteurs à forte demande locale :
+Site statique responsive en HTML et Tailwind CSS, avec trois démonstrations autonomes :
 
-| Secteur | Démonstration | Pages principales |
-| --- | --- | --- |
-| Cabinet dentaire | [`dentaire/index.html`](dentaire/index.html) | Soins, équipe, avis, rendez-vous |
-| Agence immobilière | [`immobilier/index.html`](immobilier/index.html) | Biens filtrables, quartiers, méthode, estimation |
-| Restaurant | [`restaurant/index.html`](restaurant/index.html) | Carte par catégories, salle, réservation |
+- `index.html` : page d’accueil reliant les trois sites.
+- `dentaire/index.html` : cabinet dentaire fictif (soins, équipe, avis, demande de rendez-vous).
+- `immobilier/index.html` : agence immobilière fictive (biens filtrables, quartiers, méthode, estimation).
+- `restaurant/index.html` : restaurant fictif (carte filtrable, salle, horaires, réservation).
 
-## Fonctionnalités
+Les textes, adresses, téléphones, tarifs et avis sont fictifs : remplacez-les par les informations réelles du client avant publication.
 
-- Mise en page responsive sur mobile, tablette et desktop.
-- Navigation mobile adaptée à chaque démonstration.
-- Cartes, filtres et formulaires interactifs en JavaScript natif.
-- Palette et typographie propres à chaque secteur.
-- Textes, adresses, numéros et informations clairement fictifs.
-- Aucun outil de build requis : les pages utilisent Tailwind via CDN.
+## Déploiement
+
+Aucun build n’est nécessaire. Déployez le contenu de ce dossier tel quel :
+
+- **Netlify / Vercel / GitHub Pages** : dossier publié = ce dossier, page d’entrée = `index.html`.
+- Les pages utilisent Tailwind via CDN et des images distantes (Unsplash) : vérifiez que le domaine de production autorise ces ressources ou remplacez-les par des visuels hébergés.
+- Les formulaires affichent une confirmation côté navigateur sans backend. Pour une mise en production réelle, connectez-les à un service de formulaire ou à une API.
+- Après déploiement, mettez à jour `robots.txt` avec votre domaine si vous ajoutez un `sitemap.xml`.
 
 ## Aperçu local
 
-1. Clonez le dépôt :
-   ```bash
-   git clone https://github.com/papdib/site-moderne-en-HTML-Tailwind-CSS-pour-3-secteurs-rentables.git
-   ```
-2. Lancez un serveur local :
-   ```bash
-   cd site-moderne-en-HTML-Tailwind-CSS-pour-3-secteurs-rentables
-   python3 -m http.server 4173
-   ```
-3. Ouvrez `http://localhost:4173/`.
-
-Les formulaires sont des simulations front-end : ils affichent une confirmation locale mais n'envoient aucune donnée à un serveur.
-
-Conçu par Papdib — Contact : dibdaou@gmail.com
+Ouvrez `index.html` dans un navigateur, ou servez le dossier avec un serveur statique.

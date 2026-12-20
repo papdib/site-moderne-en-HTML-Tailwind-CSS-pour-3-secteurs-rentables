@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Clinique Alizé — Cabinet dentaire à Dakar</title>
   <meta name="description" content="Clinique Alizé, cabinet dentaire aux Almadies. Soins, implants, orthodontie et urgences. Prenez rendez-vous en ligne." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#fbf9f5" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Clinique Alizé — Cabinet dentaire à Dakar" />
+  <meta property="og:description" content="Cabinet dentaire aux Almadies : soins, implants, orthodontie et urgences. Prenez rendez-vous en ligne." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,460;9..144,560&family=Outfit:wght@340;460;560&display=swap" rel="stylesheet" />
@@ -47,6 +55,7 @@
   </style>
 </head>
 <body class="bg-paper text-ink font-sans antialiased">
+  <a href="#haut" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-black focus:px-4 focus:py-2 focus:text-white">Aller au contenu</a>
   <header class="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4">
       <a href="#haut" class="flex items-center gap-3">
@@ -66,7 +75,7 @@
       <div class="flex items-center gap-3">
         <a href="tel:+221338201140" class="hidden text-sm text-ink/70 lg:block">+221 33 820 11 40</a>
         <a href="#rdv" class="bg-clay px-4 py-2 text-sm text-paper transition hover:bg-ink">Prendre RDV</a>
-        <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-line md:hidden" aria-label="Ouvrir le menu" aria-expanded="false">
+        <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-line md:hidden" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
           <span class="block h-px w-4 bg-ink"></span>
         </button>
       </div>
@@ -118,6 +127,7 @@
             src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1400&q=80"
             alt="Salle de soins lumineuse de la Clinique Alizé"
             class="aspect-[5/4] w-full object-cover"
+            fetchpriority="high"
           />
           <figcaption class="absolute bottom-4 left-4 bg-paper/95 px-4 py-3 text-sm shadow-sm">
             Cabinet aux Almadies · Route de Ngor
@@ -175,6 +185,8 @@
         src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1200&q=80"
         alt="Praticienne en consultation avec une patiente"
         class="aspect-[4/5] w-full object-cover"
+        loading="lazy"
+        decoding="async"
       />
       <div>
         <p class="text-xs uppercase tracking-[0.22em] text-pine">Approche</p>
@@ -202,17 +214,17 @@
         <h2 class="mt-3 font-serif text-4xl tracking-tight">Trois praticiens, un seul secrétariat.</h2>
         <div class="mt-10 grid gap-8 md:grid-cols-3">
           <article>
-            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Awa Ndiaye" class="aspect-[3/4] w-full object-cover object-top" />
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Awa Ndiaye" class="aspect-[3/4] w-full object-cover object-top" loading="lazy" decoding="async" />
             <h3 class="mt-4 font-serif text-2xl">Dre Awa Ndiaye</h3>
             <p class="text-sm text-paper/60">Chirurgien-dentiste · implants</p>
           </article>
           <article>
-            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80" alt="Portrait du Dr Moussa Diallo" class="aspect-[3/4] w-full object-cover object-top" />
+            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80" alt="Portrait du Dr Moussa Diallo" class="aspect-[3/4] w-full object-cover object-top" loading="lazy" decoding="async" />
             <h3 class="mt-4 font-serif text-2xl">Dr Moussa Diallo</h3>
             <p class="text-sm text-paper/60">Omnipratique · urgences</p>
           </article>
           <article>
-            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Fatou Sarr" class="aspect-[3/4] w-full object-cover object-top" />
+            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Portrait de la Dre Fatou Sarr" class="aspect-[3/4] w-full object-cover object-top" loading="lazy" decoding="async" />
             <h3 class="mt-4 font-serif text-2xl">Dre Fatou Sarr</h3>
             <p class="text-sm text-paper/60">Orthodontie · esthétique</p>
           </article>
@@ -259,11 +271,11 @@
           <div class="grid gap-4 sm:grid-cols-2">
             <label class="block text-sm sm:col-span-1">
               Nom
-              <input name="nom" required class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
+              <input name="nom" required autocomplete="name" class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
             </label>
             <label class="block text-sm">
               Téléphone
-              <input name="tel" type="tel" required class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
+              <input name="tel" type="tel" required autocomplete="tel" inputmode="tel" class="mt-1 w-full border border-line bg-paper px-3 py-2 outline-none focus:border-pine" />
             </label>
             <label class="block text-sm sm:col-span-2">
               Motif
@@ -293,7 +305,7 @@
             </label>
           </div>
           <button type="submit" class="mt-5 bg-pine px-5 py-3 text-sm text-paper transition hover:bg-pineDeep">Envoyer la demande</button>
-          <p id="rdvOk" class="mt-4 hidden text-sm text-pine">Demande enregistrée. Le secrétariat vous rappelle pour confirmer l’heure.</p>
+          <p id="rdvOk" class="mt-4 hidden text-sm text-pine" role="status">Demande enregistrée. Le secrétariat vous rappelle pour confirmer l’heure.</p>
         </form>
       </div>
     </section>
@@ -309,13 +321,21 @@
   <script>
     const menuBtn = document.getElementById("menuBtn");
     const mobileNav = document.getElementById("mobileNav");
+    const closeMenu = () => {
+      mobileNav.classList.add("hidden");
+      menuBtn.setAttribute("aria-expanded", "false");
+    };
     menuBtn.addEventListener("click", () => {
       const open = mobileNav.classList.toggle("hidden") === false;
       menuBtn.setAttribute("aria-expanded", String(open));
     });
-    mobileNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => mobileNav.classList.add("hidden"));
+    mobileNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
     });
+    const today = new Date();
+    const isoToday = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+    document.querySelector('input[name="jour"]').min = isoToday;
     document.getElementById("rdvForm").addEventListener("submit", (event) => {
       event.preventDefault();
       if (!event.currentTarget.reportValidity()) return;

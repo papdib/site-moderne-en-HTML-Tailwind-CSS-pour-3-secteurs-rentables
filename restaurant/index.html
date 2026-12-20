@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>La Terrasse de Ngor — Restaurant à Dakar</title>
   <meta name="description" content="La Terrasse de Ngor, cuisine sénégalaise et grillades face à la mer. Réservez une table pour le déjeuner ou le dîner." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#f6f0e6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="La Terrasse de Ngor — Restaurant à Dakar" />
+  <meta property="og:description" content="Cuisine sénégalaise et grillades face à la mer à Ngor. Réservez une table pour le déjeuner ou le dîner." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="../icon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,460;6..72,560&family=Outfit:wght@340;480;580&display=swap" rel="stylesheet" />
@@ -34,6 +42,7 @@
   </style>
 </head>
 <body class="bg-cream text-wineDeep font-sans antialiased">
+  <a href="#haut" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-black focus:px-4 focus:py-2 focus:text-white">Aller au contenu</a>
   <header class="absolute inset-x-0 top-0 z-30">
     <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-5 text-cream">
       <a href="#haut" class="font-serif text-2xl">La Terrasse <span class="italic">de Ngor</span></a>
@@ -43,7 +52,7 @@
         <a href="#infos" class="hover:text-sand">Horaires</a>
         <a href="#reserver" class="border border-cream/40 px-4 py-2 hover:bg-cream hover:text-wine">Réserver</a>
       </nav>
-      <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-cream/40 md:hidden" aria-label="Ouvrir le menu">
+      <button id="menuBtn" class="grid h-10 w-10 place-items-center border border-cream/40 md:hidden" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
         <span class="block h-px w-4 bg-cream"></span>
       </button>
     </div>
@@ -63,6 +72,7 @@
         src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80"
         alt="Table dressée en terrasse au coucher du soleil"
         class="absolute inset-0 h-full w-full object-cover"
+        fetchpriority="high"
       />
       <div class="absolute inset-0 bg-gradient-to-t from-wineDeep via-wineDeep/55 to-wineDeep/25"></div>
       <div class="relative mx-auto flex min-h-[100svh] max-w-6xl flex-col justify-end px-5 pb-16 pt-32 text-cream">
@@ -95,6 +105,8 @@
         src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80"
         alt="Plat dressé, herbes et sauce claire"
         class="aspect-[5/4] w-full object-cover"
+        loading="lazy"
+        decoding="async"
       />
     </section>
 
@@ -105,11 +117,11 @@
             <p class="text-xs uppercase tracking-[0.22em] text-sand">Carte</p>
             <h2 class="mt-2 font-serif text-4xl">Ce soir à Ngor</h2>
           </div>
-          <div class="flex flex-wrap gap-2" role="tablist">
-            <button data-menu="entrees" class="menu-btn bg-cream px-3 py-1.5 text-sm text-wine">Entrées</button>
-            <button data-menu="plats" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Plats</button>
-            <button data-menu="grillades" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Grillades</button>
-            <button data-menu="desserts" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Desserts</button>
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrer la carte">
+            <button type="button" data-menu="entrees" aria-pressed="true" class="menu-btn bg-cream px-3 py-1.5 text-sm text-wine">Entrées</button>
+            <button type="button" data-menu="plats" aria-pressed="false" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Plats</button>
+            <button type="button" data-menu="grillades" aria-pressed="false" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Grillades</button>
+            <button type="button" data-menu="desserts" aria-pressed="false" class="menu-btn border border-cream/30 px-3 py-1.5 text-sm">Desserts</button>
           </div>
         </div>
 
@@ -198,9 +210,9 @@
       <p class="text-xs uppercase tracking-[0.22em] text-leaf">La salle</p>
       <h2 class="mt-2 font-serif text-4xl">Terrasse jusqu’à 23 h, salle climatisée derrière.</h2>
       <div class="mt-8 grid gap-4 md:grid-cols-3">
-        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Salle du restaurant, tables en bois" class="aspect-[4/5] w-full object-cover md:col-span-1" />
-        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80" alt="Terrasse en fin de journée" class="aspect-[4/5] w-full object-cover" />
-        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Grillades au feu" class="aspect-[4/5] w-full object-cover" />
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Salle du restaurant, tables en bois" class="aspect-[4/5] w-full object-cover md:col-span-1" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80" alt="Terrasse en fin de journée" class="aspect-[4/5] w-full object-cover" loading="lazy" decoding="async" />
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Grillades au feu" class="aspect-[4/5] w-full object-cover" loading="lazy" decoding="async" />
       </div>
     </section>
 
@@ -232,10 +244,10 @@
       <form id="resaForm" class="bg-white/60 p-6 sm:p-8" novalidate>
         <div class="grid gap-4 sm:grid-cols-2">
           <label class="text-sm">Nom
-            <input name="nom" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+            <input name="nom" required autocomplete="name" class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
           </label>
           <label class="text-sm">Téléphone
-            <input name="tel" type="tel" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
+            <input name="tel" type="tel" required autocomplete="tel" inputmode="tel" class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
           </label>
           <label class="text-sm">Date
             <input name="date" type="date" required class="mt-1 w-full border border-wine/15 bg-cream px-3 py-2 outline-none focus:border-ember" />
@@ -263,7 +275,7 @@
           </label>
         </div>
         <button type="submit" class="mt-5 bg-wine px-5 py-3 text-sm text-cream transition hover:bg-ember">Demander la table</button>
-        <p id="resaOk" class="mt-4 hidden text-sm text-leaf">Demande envoyée. Nous appelons pour confirmer la table.</p>
+        <p id="resaOk" class="mt-4 hidden text-sm text-leaf" role="status">Demande envoyée. Nous appelons pour confirmer la table.</p>
       </form>
     </section>
   </main>
@@ -278,8 +290,18 @@
   <script>
     const menuBtn = document.getElementById("menuBtn");
     const mobileNav = document.getElementById("mobileNav");
-    menuBtn.addEventListener("click", () => mobileNav.classList.toggle("hidden"));
-    mobileNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => mobileNav.classList.add("hidden")));
+    const closeMenu = () => {
+      mobileNav.classList.add("hidden");
+      menuBtn.setAttribute("aria-expanded", "false");
+    };
+    menuBtn.addEventListener("click", () => {
+      const open = mobileNav.classList.toggle("hidden") === false;
+      menuBtn.setAttribute("aria-expanded", String(open));
+    });
+    mobileNav.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
 
     const menuButtons = document.querySelectorAll(".menu-btn");
     const panels = document.querySelectorAll(".menu-panel");
@@ -287,6 +309,7 @@
       btn.addEventListener("click", () => {
         menuButtons.forEach((b) => {
           const on = b === btn;
+          b.setAttribute("aria-pressed", String(on));
           b.classList.toggle("bg-cream", on);
           b.classList.toggle("text-wine", on);
           b.classList.toggle("border", !on);
@@ -298,6 +321,9 @@
       });
     });
 
+    const today = new Date();
+    const isoToday = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+    document.querySelector('input[name="date"]').min = isoToday;
     document.getElementById("resaForm").addEventListener("submit", (event) => {
       event.preventDefault();
       if (!event.currentTarget.reportValidity()) return;

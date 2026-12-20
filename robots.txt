@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Après déploiement, décommentez et remplacez par votre domaine.
+# Sitemap: https://votre-domaine.fr/sitemap.xml
